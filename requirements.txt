@@ -1,0 +1,9 @@
+uvicorn
+fastapi==0.115.13
+python-dotenv
+httpx
+psycopg2-binary==2.9.9
+python-multipart==0.0.12
+alembic
+asyncpg
+sqlmodel

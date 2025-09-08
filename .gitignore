@@ -1,0 +1,15 @@
+# Node
+*/.next
+node_modules
+
+# Misc
+.DS_Store
+*.pyc
+
+# DB
+db/data
+dump.sql
+
+# Secrets
+.env
+secrets
